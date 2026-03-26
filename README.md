@@ -12,7 +12,7 @@ A solenoid lock based system with ESP32 where if a person enters wrong password,
 - GSM Module
 Working
 The system verifies the entered password. If correct, the solenoid unlocks. If incorrect, the buzzer is activated.
-Simulation link : https://wokwi.com/projects/411694561003272193
+Simulation link : https://wokwi.com/projects/411694561003272193. Here led is used instead of solenoid lock just for simulation purpose. when correct password is entered led blinks. Likewise, when correct password entered, lock opens.
 code :
 #include <Keypad.h>
 
